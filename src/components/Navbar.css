@@ -1,0 +1,28 @@
+.navbar {
+ 
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+}
+
+.logo {
+  color: #e4572e;
+  font-weight: 800;
+  font-size: 26px;
+  line-height: 20px;
+  margin-left:40px;
+}
+
+.navbar ul {
+ 
+  margin-right:50px;
+ 
+   display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.active {
+  color: #e4572e;
+}

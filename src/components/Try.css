@@ -1,0 +1,62 @@
+.try {
+  position: relative; /* needed for splash positioning */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 100px 80px;
+  overflow: hidden; /* hides overflow of splash */
+}
+
+/* LEFT IMAGE */
+.try-left {
+  flex: 1;
+}
+
+.img1 {
+  width: 90%;
+  max-width: 450px;
+}
+
+/* RIGHT CONTENT */
+.try-right {
+  flex: 1;
+  max-width: 450px;
+  position: relative;
+  z-index: 2; /* keeps text above splash */
+}
+
+.try-right h1 {
+  font-size: 48px;
+  font-weight: 900;
+  line-height: 1;
+  margin-bottom: 20px;
+  margin-right:180px;
+}
+
+/* highlight words */
+.try-right span {
+  color: #e4572e;
+}
+
+/* BUTTON */
+.btn-dark {
+  background: black;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 20px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* SPLASH IMAGE */
+.splash {
+  position: absolute;
+  bottom: -10px;
+  right: -200px;
+  /* z-index: 1; */
+}
+
+.splash img {
+  width: 400px;
+}

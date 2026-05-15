@@ -1,0 +1,56 @@
+.newsletter {
+  width: 100%;
+  padding: 100px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;   /* center horizontally */
+  justify-content: center;
+  text-align: center;
+
+}
+
+/* 🔥 HEADING STYLE */
+.newsletter h2 {
+  font-size: 42px;
+  font-weight: 900;
+  margin-bottom: 30px;
+}
+
+.newsletter span {
+  color: #e4572e;
+}
+
+/* 🧾 FORM BOX (MUI BOX) */
+.newsletter form {
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+ 
+}
+
+/* ⚪ MAKE INPUTS WHITE */
+.MuiTextField-root {
+  width: 100%;
+}
+
+.MuiOutlinedInput-root {
+  background-color: white;   /* 👈 THIS MAKES IT WHITE */
+  border-radius: 50px;
+}
+
+/* REMOVE DEFAULT BORDER COLOR */
+.MuiOutlinedInput-notchedOutline {
+  border: none;
+}
+
+/* OPTIONAL: ADD SHADOW FOR CLEAN LOOK */
+.MuiOutlinedInput-root {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* 🔘 BUTTON CENTER */
+.MuiButton-root {
+  margin-top: 10px;
+  align-self: center;
+}
